@@ -1,4 +1,6 @@
-Minha Escala 2.4 — PWA GitHub Pages.
+Minha Escala 2.5 — PWA GitHub Pages.
+
+Novidades: tela inicial mais compacta, botão Alterar escala abaixo do calendário, editor simplificado (escolha o turno e toque nos dias em sequência; o padrão se repete sozinho; dias tocados em cor viva, os demais apagados) e tutorial interativo no primeiro uso (botão ? no editor para rever).
 
 Novidade: montagem de padrão personalizado de 1 a 31 dias, com data real de início. Cada dia pode ser definido como DIA, NOITE, FOLGA ou PLANTÃO. O ciclo se repete automaticamente em todos os meses. Durante a edição, as cores aparecem suaves; depois de salvar, o calendário principal usa cores completas.
 
