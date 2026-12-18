@@ -1,1 +1,7 @@
-Minha Escala 2.3 — PWA GitHub Pages. Inclui avisos para 30 e 31 de dezembro e orientação de instalação no primeiro uso conforme Android/iPhone. Extraia todos os arquivos na raiz da branch main. O aviso de instalação aparece uma única vez por navegador, após configurar a escala. A instalação depende do navegador e de seus critérios de elegibilidade.
+Minha Escala 2.4 — PWA GitHub Pages.
+
+Novidade: montagem de padrão personalizado de 1 a 31 dias, com data real de início. Cada dia pode ser definido como DIA, NOITE, FOLGA ou PLANTÃO. O ciclo se repete automaticamente em todos os meses. Durante a edição, as cores aparecem suaves; depois de salvar, o calendário principal usa cores completas.
+
+Também é possível marcar a escala como administrativa para destacar feriados nacionais e ativar a opção SEM PLANTÃO. O botão “Alterar minha escala” permite editar o padrão posteriormente. Configurações antigas 5x1, 4x2 e administrativo continuam funcionando até que o usuário decida montar um novo padrão; ao editar uma configuração antiga, o editor sugere uma sequência equivalente.
+
+Para atualizar, extraia todos os arquivos na raiz da branch main do repositório GitHub Pages. Dados de escala ficam salvos no navegador do usuário.
