@@ -1,4 +1,4 @@
-Minha Escala 10.0 — PWA GitHub Pages.
+Minha Escala 11.0 — PWA GitHub Pages.
 
 Novidades: tela inicial mais compacta, botão Alterar escala abaixo do calendário, editor simplificado (escolha o turno e toque nos dias em sequência; o padrão se repete sozinho; dias tocados em cor viva, os demais apagados) e tutorial interativo no primeiro uso (botão ? no editor para rever).
 
